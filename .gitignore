@@ -1,0 +1,21 @@
+# Secrets: the bot token and your Telegram ID. Never commit these.
+telegram_download_manager_config.json
+
+# The download queue (local state)
+telegram_download_manager_queue.db
+telegram_download_manager_queue.db-journal
+telegram_download_manager_queue.db-wal
+telegram_download_manager_queue.db-shm
+telegram_download_manager_stop
+telegram_download_manager_log.txt
+
+# Unfinished downloads
+*.part
+*.part.json
+*.part.json.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
