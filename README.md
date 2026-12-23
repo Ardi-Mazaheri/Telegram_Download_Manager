@@ -5,6 +5,8 @@
 A download manager that you control from Telegram. Send or forward links to your own bot,
 and the files download on your PC with 4–8 connections per file.
 
+![How Telegram Download Manager works: send links, they are queued on your PC, each file downloads over 8 connections, progress shows in the chat, and you are notified when the queue is empty](docs/how-it-works.svg)
+
 ## Features
 
 - Several connections per file: a connection that finishes early takes over half of the largest part still left
